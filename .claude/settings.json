@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/admin/**)",
+      "mcp__context7__resolve-library-id",
+      "Bash(pnpm *)",
+      "Bash(git *)",
+      "Bash(gh *)"
+    ]
+  },
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@context7/mcp-server"
+      ],
+      "env": {
+        "CONTEXT7_API_KEY": "ctx7sk-f600cf55-d236-45cd-ae10-e48d6300e413"
+      }
+    }
+  }
+}
